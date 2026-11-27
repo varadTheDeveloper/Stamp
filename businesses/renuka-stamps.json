@@ -1,0 +1,88 @@
+{
+  "slug": "renuka-stamps",
+  "name": "Renuka Stamps",
+  "tagline": "Rubber stamps · Self-inking · Seals · Pune",
+  "logo": "",
+  "theme": "steel",
+  "reviewUrl": "",
+  "googlePlaceId": "",
+  "_reviewLinkNote": "TODO: add the Place ID. Send the shop's Google Maps share link (maps.app.goo.gl/...) and run: npm run placeid -- \"<link>\"",
+  "poweredBy": {
+    "label": "",
+    "url": ""
+  },
+  "contact": {
+    "phone": "+917875313177",
+    "whatsapp": "917875313177",
+    "email": "",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "mapsUrl": "",
+    "address": "Pune, Maharashtra"
+  },
+  "map": {
+    "query": "Renuka Stamps, Pune",
+    "zoom": 15
+  },
+  "categories": [
+    {
+      "id": "rubber",
+      "label": "Rubber stamps",
+      "good": [
+        "Clear sharp impression",
+        "Design made as I wanted",
+        "Ready on time"
+      ],
+      "bad": [
+        "Took longer than promised",
+        "Mistake in the text"
+      ]
+    },
+    {
+      "id": "selfink",
+      "label": "Self-inking stamps",
+      "good": [
+        "Smooth to use",
+        "Good build quality",
+        "Ink lasts long"
+      ],
+      "bad": [
+        "Ink ran out quickly"
+      ]
+    },
+    {
+      "id": "seal",
+      "label": "Seals & embossers",
+      "good": [
+        "Neat company seal",
+        "Strong embossing"
+      ],
+      "bad": [
+        "Embossing too light"
+      ]
+    }
+  ],
+  "general": {
+    "good": [
+      "Quick service",
+      "Fair prices",
+      "Helpful with the design",
+      "Showed a proof first"
+    ],
+    "bad": [
+      "Had to wait",
+      "Prices felt high",
+      "Hard to reach on phone"
+    ]
+  },
+  "sections": [
+    {
+      "eyebrow": "Your review",
+      "title": "Help the next customer decide",
+      "paragraphs": [
+        "If you've ordered from us recently, a short honest review on Google helps other customers in Pune know what to expect. Thank you!"
+      ]
+    }
+  ]
+}
