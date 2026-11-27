@@ -1,0 +1,10 @@
+// Cloudflare Workers settings. Used when the project is created with the
+// "Workers" flow (Deploy command: npx wrangler deploy).
+// "name" must match the Worker's name in the Cloudflare dashboard.
+// Build command in Cloudflare: npm run build:cf
+{
+  "name": "renukastamp",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS" }
+}
