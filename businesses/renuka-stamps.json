@@ -1,0 +1,110 @@
+{
+  "slug": "renuka-stamps",
+  "name": "Renuka Stamps & Printers",
+  "tagline": "Rubber stamps · Self-inking · Seals · Printing · Narhe, Pune",
+  "logo": "",
+  "theme": "steel",
+  "reviewUrl": "",
+  "googlePlaceId": "ChIJIbXvbteVwjsRXUzWwIoLr9E",
+  "_reviewLinkNote": "Place ID from the shop's Google Maps share link (https://maps.app.goo.gl/YevtAE6CX5j1f2BF8), listing id 0x3bc295d76eefb521:0xd1af0b8ac0d64c5d.",
+  "poweredBy": {
+    "label": "",
+    "url": ""
+  },
+  "contact": {
+    "phone": "+917875313177",
+    "whatsapp": "917875313177",
+    "email": "",
+    "website": "",
+    "instagram": "",
+    "facebook": "",
+    "mapsUrl": "https://maps.app.goo.gl/YevtAE6CX5j1f2BF8",
+    "address": "Flat No. 1, B Wing, Shri Ganesh Niwas, Gokul Nagar, Dhayari Phata, Narhe Road, Narhe, Pune 411041",
+    "phone2": "+918999609155"
+  },
+  "map": {
+    "query": "Renuka Stamps & Printers, Gokul Nagar, Narhe Road, Narhe, Pune 411041",
+    "zoom": 16
+  },
+  "categories": [
+    {
+      "id": "selfink",
+      "label": "Self-inking stamps",
+      "good": [
+        "Smooth to use",
+        "Good build quality",
+        "Ink lasts long"
+      ],
+      "bad": [
+        "Ink ran out quickly"
+      ]
+    },
+    {
+      "id": "rubber",
+      "label": "Rubber stamps",
+      "good": [
+        "Clear sharp impression",
+        "Design made as I wanted",
+        "Custom art or logo stamp"
+      ],
+      "bad": [
+        "Mistake in the text"
+      ]
+    },
+    {
+      "id": "seal",
+      "label": "Seals & embossers",
+      "good": [
+        "Neat company seal",
+        "Strong embossing"
+      ],
+      "bad": [
+        "Embossing too light"
+      ]
+    },
+    {
+      "id": "printing",
+      "label": "Visiting cards & ID cards",
+      "good": [
+        "Good print quality",
+        "Nice card finish",
+        "ID cards with lanyards"
+      ],
+      "bad": [
+        "Colours came out different"
+      ]
+    }
+  ],
+  "general": {
+    "good": [
+      "Urgent order made fast",
+      "Ready on time",
+      "Fair prices",
+      "Helpful with the design",
+      "Showed a proof first"
+    ],
+    "bad": [
+      "Took longer than promised",
+      "Had to wait",
+      "Prices felt high",
+      "Hard to reach on phone"
+    ]
+  },
+  "sections": [
+    {
+      "eyebrow": "About us",
+      "title": "Stamps made to order in Narhe",
+      "paragraphs": [
+        "Renuka Stamps & Printers makes self-inking and rubber stamps, with urgent orders made to order.",
+        "Visit us at Gokul Nagar, Dhayari Phata, Narhe Road, or call 78753 13177 / 89996 09155."
+      ]
+    },
+    {
+      "eyebrow": "Your review",
+      "title": "Help the next customer decide",
+      "paragraphs": [
+        "If you've ordered from us recently, a short honest review on Google helps other customers in Pune know what to expect. Thank you!"
+      ]
+    }
+  ]
+}
