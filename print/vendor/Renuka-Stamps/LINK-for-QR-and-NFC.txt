@@ -1,7 +1,7 @@
 Renuka Stamps & Printers, Narhe, Pune
 
 Put this exact link in the QR code AND write it on the NFC tag:
-https://renukastamps.vercel.app/
+https://renukastamps.thegrowthstep.workers.dev/
 
 - Use a static QR with this link directly. No dynamic QR, short links or redirects.
 - NFC: NTAG213 or NTAG215 (use an on-metal tag if the stand is metal). Write one URL record with the link above, test it, then lock the tag.
