@@ -4,9 +4,9 @@
   "tagline": "Rubber stamps · Self-inking · Seals · Printing · Narhe, Pune",
   "logo": "",
   "theme": "steel",
-  "reviewUrl": "https://www.google.com/maps/search/?api=1&query=Renuka+Stamps+%26+Printers+Narhe+Pune",
-  "googlePlaceId": "",
-  "_reviewLinkNote": "TEMPORARY: opens the shop on Google Maps (customer taps 'Write a review'). Replace with the Place ID (googlePlaceId) or the owner's 'Ask for reviews' link, and clear reviewUrl. Get the Place ID from a maps.app.goo.gl share link with: npm run placeid -- \"<link>\"",
+  "reviewUrl": "",
+  "googlePlaceId": "ChIJIbXvbteVwjsRXUzWwIoLr9E",
+  "_reviewLinkNote": "Place ID from the shop's Google Maps share link (https://maps.app.goo.gl/YevtAE6CX5j1f2BF8), listing id 0x3bc295d76eefb521:0xd1af0b8ac0d64c5d.",
   "poweredBy": {
     "label": "",
     "url": ""
@@ -18,7 +18,7 @@
     "website": "",
     "instagram": "",
     "facebook": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Renuka+Stamps+%26+Printers+Narhe+Pune",
+    "mapsUrl": "https://maps.app.goo.gl/YevtAE6CX5j1f2BF8",
     "address": "Flat No. 1, B Wing, Shri Ganesh Niwas, Gokul Nagar, Dhayari Phata, Narhe Road, Narhe, Pune 411041",
     "phone2": "+918999609155"
   },

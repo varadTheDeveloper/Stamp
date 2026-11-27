@@ -2,7 +2,7 @@
 
 QR / NFC review page for **Renuka Stamps & Printers, Narhe, Pune** (`businesses/renuka-stamps.json`). It opens at the site root.
 
-- Google review link: **temporary**. The Post button opens the shop on Google Maps, where the customer taps "Write a review". To go straight to the review box, put the Place ID in `googlePlaceId` (get it from a Google Maps share link with `npm run placeid -- "<link>"`) and empty `reviewUrl`.
+- Google review link: Place ID `ChIJIbXvbteVwjsRXUzWwIoLr9E` (from the shop's Google Maps share link). The Post button opens Google's review box directly.
 - Standee: `/qr.html` (add `?nfc=1&size=4x4` or `size=4x6` for the vendor sizes).
 
 A customer scans the standee, taps a star rating, taps what they liked (or didn't), and gets a short draft written from **their own choices**. They edit it, tap **Copy & open Google**, and paste it into the Google review box.
