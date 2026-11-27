@@ -324,6 +324,7 @@
     var c = biz.contact || {};
     var lines = ["BEGIN:VCARD", "VERSION:3.0", "N:;" + vEsc(biz.name) + ";;;", "FN:" + vEsc(biz.name), "ORG:" + vEsc(biz.name)];
     if (c.phone) lines.push("TEL;TYPE=WORK,VOICE:" + c.phone);
+    if (c.phone2) lines.push("TEL;TYPE=WORK,VOICE:" + c.phone2);
     if (c.whatsapp && ("+" + String(c.whatsapp).replace(/\D/g, "")) !== c.phone) lines.push("TEL;TYPE=CELL:+" + String(c.whatsapp).replace(/\D/g, ""));
     if (c.email) lines.push("EMAIL:" + c.email);
     if (c.website || c.instagram) lines.push("URL:" + (c.website || c.instagram));

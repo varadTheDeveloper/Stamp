@@ -1,6 +1,6 @@
-# Renuka Stamps review page
+# Renuka Stamps & Printers review page
 
-QR / NFC review page for **Renuka Stamps, Pune** (`businesses/renuka-stamps.json`). It opens at the site root.
+QR / NFC review page for **Renuka Stamps & Printers, Narhe, Pune** (`businesses/renuka-stamps.json`). It opens at the site root.
 
 - Google review link: **not set yet**. Add the shop's Place ID to `googlePlaceId` (get it from a Google Maps share link with `npm run placeid -- "<link>"`). Until then, the Post button only copies the review.
 - Standee: `/qr.html` (add `?nfc=1&size=4x4` or `size=4x6` for the vendor sizes).
