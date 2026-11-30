@@ -79,7 +79,7 @@ The same repo runs on Cloudflare Pages too. Its free plan allows commercial use 
 4. Optional AI drafting: **Settings → Variables and Secrets** → add `ANTHROPIC_API_KEY` (as a Secret) and optionally `CLAUDE_MODEL`, then redeploy.
 
 **Cloudflare's newer "Workers" setup screen** (it shows *Deploy command: `npx wrangler deploy`*) also works: `wrangler.jsonc` and `worker/index.js` are included. Use:
-- Project name: `renukastamp` (it must match `"name"` in `wrangler.jsonc`; change both together)
+- Project name: `renukastamps` (it must match `"name"` in `wrangler.jsonc`; change both together)
 - Build command: `npm run build:cf`
 - Deploy command: `npx wrangler deploy` (the default)
 
